@@ -12,9 +12,6 @@ The main goal of this repository is to build a strong foundation in programming 
 - Arrays
 - Basic algorithmic exercises
 
-## 🎓 Background
-I am a 1st-year Computer Engineering student at Kayseri University, focusing on learning core programming concepts and writing clean, readable C code.
-
 ## 🛠 Technologies
 - C Programming Language
 - GCC
